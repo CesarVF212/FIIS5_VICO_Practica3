@@ -52,3 +52,9 @@ En ambos enfoques será necesaria la entrega de:
 | Generación | Videojuegos | Downloads – Pokédex (veekun) |
 
 > Todos los datasets vienen etiquetados.
+
+# Instalación
+- Descargar el código fuente del repositorio.
+- Descagar el dataset (https://drive.google.com/file/d/1BHmPgu8EsHoFDDkMGLVoXIlCth2dW6Yx/view) y colocarlo en el mismo directorio que el archivo **main.py**
+- (Recomendado) crear un entorno virtual.
+- Instalar las dependencias, listadas en el documento **"requirements.txt"** ($$ pip install -r "requirements.txt")

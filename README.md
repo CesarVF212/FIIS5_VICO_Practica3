@@ -52,3 +52,8 @@ For both approaches, you must submit:
 | Generation | Video games | Downloads – Pokédex (veekun) |
 
 > All datasets are labeled.
+
+# Get started
+ - Download the source code for this repository.
+ - Download the dataset (https://drive.google.com/file/d/1BHmPgu8EsHoFDDkMGLVoXIlCth2dW6Yx/view) and put it into the working repository, in the same level as the **"main.py"** file.
+ - (Recomended): create a venv and download the required packages listed in the **"requirements.txt" file.** ($$ pip install -r "requirements.txt")
