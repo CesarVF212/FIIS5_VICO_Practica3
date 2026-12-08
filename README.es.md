@@ -1,6 +1,7 @@
 # Práctica 3: Trabajo de investigación
 
 [English version](README.md)
+![Neural network](assets/cover.webp)
 
 La realización de esta práctica será en **grupos de 3 o 4 estudiantes**.
 

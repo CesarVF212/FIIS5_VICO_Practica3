@@ -1,6 +1,7 @@
 # Assignment 3: Research Project
 
 [Versión en español](README.es.md)
+![Neural network](assets/cover.webp)
 
 This assignment is done in **groups of 3 or 4 students**.
 
