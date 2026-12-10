@@ -3,3 +3,11 @@
 *.synctex.gz
 *.tex
 *.toc
+*.acn
+*.glo
+*.ist
+*.bib
+*.bbl
+*.blg
+
+memoria/imgs
