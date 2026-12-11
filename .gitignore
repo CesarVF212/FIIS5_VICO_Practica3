@@ -9,5 +9,6 @@
 *.bib
 *.bbl
 *.blg
+*.out
 
 memoria/imgs
